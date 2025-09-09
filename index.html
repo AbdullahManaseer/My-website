@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABDULLAH.MEKLID</title>
+    <style>
+    body {
+    font-family: Arial, sans-serif;
+    width: 100vw;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #141111;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* يجعل البطاقات بمحاذاة اليسار */
+    justify-content: flex-start;
+}
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #1f1919;
+            color: rgb(255, 255, 255);
+            border-radius: 25px;
+        }
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #4c9daf;
+            font-weight: bold;
+        }
+      section {
+    max-width: 800px;
+    width: 100%; 
+    margin: 20px 0 20px 20px; 
+    padding: 20px;
+    background-color: rgb(182, 182, 182);
+    border-radius: 10px;
+    transition: box-shadow 0.3s, background 0.3s, transform 0.3s;
+}
+            section:hover {
+    background: #69e0cc;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    transform: translateY(-5px) scale(1.03);
+    color: #fff;
+}
+        h2 {
+            color: #04927a;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ddd;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="C:\Users\Lenovo\Desktop\photo project\moon2" alt="صورتي الشخصية">
+        <h1>WELCOME </h1>
+        <h2>Hello, Abdullah'M programming site</h2>
+        <P>Web Developer/Designer</p>
+    </header>
+
+    <nav>
+        <a href="#about">عنّي</a>
+        <a href="#projects">أعمالي</a>
+        <a href="#contact">تواصل معي</a>
+    </nav>
+
+    <section id="about">
+        <h2>عنّي</h2>
+        <p>Software Developer, Designer, Front End</p>
+        
+    </section>
+
+
+
+
+
+
+    <section id="projects">
+        <h2>أعمالي / مشاريعي</h2>
+        <ul>
+            <li><a href="https://github.com/AbdullahManaseer/Password-generator">Password generator </a> &nbsp; مولد كلمات مرور</li>
+            <li><a href="https://github.com/AbdullahManaseer/calculator"> calculator</a> &nbsp; calculator</li>
+            <li><a href="https://github.com/AbdullahManaseer/My-Favorite-List"> Favorite-List</a> &nbsp; My-Favorite-List</li>
+        </ul>
+    </section>
+
+
+
+
+
+
+
+
+    <section id="contact">
+        <h2>تواصل معي</h2>
+        <p>يمكنك التواصل معي عبر البريد الإلكتروني أو وسائل التواصل الاجتماعي التالية:</p>
+        <ul>
+            <li> <a href="nav">balmnasyr162@gmail.com
+</a></li>
+            <li><a href="https://www.linkedin.com/in/abdullah-al-salaitah-a27327345/">LinkedIn</a></li>
+            <li><a href="https://github.com/AbdullahManaseer">GitHub</a></li>
+        </ul>
+    </section>
+    
+    <section id="c">
+        <h2></h2>
+        <ul>
+            <li>
+                <li>
+
+                </li>
+            </li>
+        </ul>
+    </section>
+      <section id="c">
+        <h2></h2>
+        <ul>
+            <li>
+                <li>
+                    
+                </li>
+            </li>
+        </ul>
+    </section>
+      <section id="c">
+        <h2></h2>
+        <ul>
+            <li>
+                <li>
+                    
+                </li>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 [Abdullah.M] جميع الحقوق محفوظة.</p>
+    </footer>
+    <script>
+let links = document.querySelectorAll("nav a");
+
+links.forEach(link => {
+    link.addEventListener("click", function(e){
+        e.preventDefault(); 
+        let targetId = this.getAttribute("href")
+        let targetSection = document.querySelector(targetId);
+        if(targetSection) {
+            targetSection.scrollIntoView({ behavior: "smooth" });
+        }
+    });
+});
+
+let header = document.querySelector("header");
+
+window.addEventListener("scroll", function(){
+    if(window.scrollY > 50){ 
+        header.style.backgroundColor = "#333"; 
+    } else {
+        header.style.backgroundColor = "#4c7faf"; 
+    }
+});
+let projectItems = document.querySelectorAll("#projects li");
+
+projectItems.forEach(item => {
+    item.addEventListener("click", function(){
+        alert("تفاصيل المشروع: " + this.textContent);
+    });
+});
+
+
+    </script>
+
+</body>
+</html>
